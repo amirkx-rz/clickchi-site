@@ -1,0 +1,6 @@
+{
+  "name": "ClickChi | کلیکچی",
+  "description": "استودیو خدمات دیجیتال کلیکچی در تهران — طراحی سایت کسب‌وکار، منوی QR کافه و رستوران، کاتالوگ و فروشگاه آنلاین، اپ و ابزار اتوماسیون، چت‌بات هوش مصنوعی، پاورپوینت حرفه‌ای و ترجمه تخصصی با ویرایش انسانی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
