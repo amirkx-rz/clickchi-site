@@ -163,7 +163,7 @@ export const PROJECTS: ProjectItem[] = [
     statusLabel: 'دمو زنده',
     isLive: true,
     liveUrl: BRAND.yasinMenuUrl,
-    image: '/src/assets/images/portfolio_yasin_qr_navy_1798711124133.jpg',
+    image: '/src/assets/images/portfolio_yasin_qr_navy_1798711124133.webp',
     imageAlt: 'نمای منوی QR دیجیتال فست‌فود یاسین کینگ روی میز سرمه‌ای با برگر و سیب‌زمینی',
     highlights: [
       'باز شدن سریع و بدون نیاز به نصب اپلیکیشن',
@@ -184,7 +184,7 @@ export const PROJECTS: ProjectItem[] = [
       'طراحی اختصاصی برای کسب‌وکارهای محلی، کلینیک‌ها، دفترهای مهندسی و استودیوها در تهران. تمرکز این طرح بر خوانایی بالا، انتقال حس اعتماد در نگاه اول و هدایت شفاف بازدیدکننده به تماس یا پیام اینستاگرام است.',
     statusLabel: 'نمونه مفهومی',
     isLive: false,
-    image: '/src/assets/images/portfolio_website_navy_1798711124417.jpg',
+    image: '/src/assets/images/portfolio_website_navy_1798711124417.webp',
     imageAlt: 'نمایش مفهوم طراحی وب‌سایت کسب‌وکار با تم سرمه‌ای و سبز لیمویی روی لپ‌تاپ',
     highlights: [
       'طراحی واکنش‌گرا با تایپوگرافی استاندارد فارسی',
@@ -205,7 +205,7 @@ export const PROJECTS: ProjectItem[] = [
       'جایگزین حرفه‌ای برای ارسال فایل‌های سنگین PDF در چت؛ با این کاتالوگ آنلاین، خریدار می‌تواند محصولات را بر اساس دسته‌بندی یا بودجه بررسی کند و جزئیات دقیق را قبل از ثبت سفارش در یک لینک سبک ببیند.',
     statusLabel: 'نمونه مفهومی',
     isLive: false,
-    image: '/src/assets/images/portfolio_catalog_navy_1798711124841.jpg',
+    image: '/src/assets/images/portfolio_catalog_navy_1798711124841.webp',
     imageAlt: 'نمایش مفهوم کاتالوگ آنلاین و فروشگاه دیجیتال با تم سرمه‌ای روی تبلت',
     highlights: [
       'نمایش باکیفیت تصاویر محصولات بدون افت سرعت',
@@ -226,7 +226,7 @@ export const PROJECTS: ProjectItem[] = [
       'مناسب کسب‌وکارهایی که روزانه ده‌ها پیام مشابه در اینستاگرام یا پیام‌رسان‌ها دریافت می‌کنند. این ابزار درخواست‌ها را در یک فرم ساختاریافته می‌گیرد، دسته‌بندی می‌کند و گزارش مرتب در اختیار مدیریت می‌گذارد.',
     statusLabel: 'نمونه مفهومی',
     isLive: false,
-    image: '/src/assets/images/portfolio_automation_navy_1798711125239.jpg',
+    image: '/src/assets/images/portfolio_automation_navy_1798711125239.webp',
     imageAlt: 'نمای مفهومی ابزار اتوماسیون و اپلیکیشن مدیریت سفارش با نورپردازی سبز لیمویی',
     highlights: [
       'ثبت دقیق اطلاعات مشتری و سفارش در یک مسیر ثابت',
